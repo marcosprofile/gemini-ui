@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
 
 import { LinkBtnComponent } from './link-btn.component';
 
@@ -8,7 +9,8 @@ describe('LinkBtnComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LinkBtnComponent]
+      schemas: [CUSTOM_ELEMENTS_SCHEMA],
+      declarations: [LinkBtnComponent]
     })
     .compileComponents();
     

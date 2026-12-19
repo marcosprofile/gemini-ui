@@ -8,7 +8,7 @@ describe('LocationComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [LocationComponent]
+      declarations: [LocationComponent]
     })
     .compileComponents();
     

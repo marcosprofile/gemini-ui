@@ -1,12 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { SharedModule } from '../../shared/shared.module';
 
 @Component({
-  selector: 'app-menu-lateral',
-  standalone: true,
-  imports: [ SharedModule ],
-  templateUrl: './menu-lateral.component.html',
-  styleUrl: './menu-lateral.component.css'
+    selector: 'app-menu-lateral',
+    imports: [SharedModule],
+    templateUrl: './menu-lateral.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: './menu-lateral.component.css'
 })
 export class MenuLateralComponent implements OnInit {
   menuElement: HTMLElement | null = null

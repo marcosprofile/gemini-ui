@@ -8,7 +8,7 @@ describe('TextoDestaqueComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TextComponent]
+      declarations: [TextComponent]
     })
     .compileComponents();
 
